@@ -1,0 +1,6 @@
+#!/bin/sh
+# Attempt to auto-sync every checkpoint commit to origin/main.
+# Failures are logged; the agent must still verify the remote SHA.
+ROOT="$(git rev-parse --show-toplevel)" || exit 0
+LOG="$ROOT/.git/auto-push.log"
+GIT_TERMINAL_PROMPT=0 GCM_INTERACTIVE=never git push origin HEAD:main >>"$LOG" 2>&1 || true
