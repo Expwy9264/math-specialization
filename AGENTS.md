@@ -7,7 +7,7 @@
 
 ## Mandatory auto-sync
 
-Work on `main`. At every substantive checkpoint:
+Work on `main`. A checkpoint is any verified lemma, theorem, explicit LMI description, counterexample, lower bound, proof-step validation, or rigorously excluded attack route — not completion of all four subproblems. At every checkpoint:
 
 1. `git pull --rebase origin main` (or fetch and rebase).
 2. Verify what changed with `git status` and `git diff`.
