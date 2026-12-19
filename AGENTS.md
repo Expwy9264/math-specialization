@@ -3,7 +3,7 @@
 - Current task: solve pure mathematics Problem M in `MATH-PROBLEM.md` using only linear algebra, spectral theory, convex geometry, real algebraic geometry, and linear matrix inequalities.
 - Read `MATH-PROBLEM.md`, `README.md`, and this file before acting. Do not invoke external memory or old conversations; use only this repository and your own derivations.
 - New work goes under `BREAKTHROUGH/PROBLEM/`. Do not overwrite `MATH-PROBLEM.md`, `README.md`, `AGENTS.md`, or other baseline files.
-- Do not read or use unrelated directories outside this repository.
+- Only access this repository. Do not access, read, clone, or cite any other repository (local or remote), its branches, commits, issues, or files. Mathematical literature search is allowed, but never enter another repository.
 
 ## Mandatory auto-sync
 
@@ -27,7 +27,7 @@ Never force-push, rewrite history, or commit secrets/tokens. If a push fails, re
 
 ## Pure mathematics rules
 
-- Problem M is about explicit LMI descriptions, spectrahedrality, and minimal description size. It is not about running time or programs.
+- Problem M is about explicit LMI descriptions, spectrahedrality, and minimal description size. It is a pure mathematics problem.
 - A proof must be rigorous. Finite numerical checks may illustrate but do not prove a general statement.
 - Do not stop at a literature review, a definition, a finite experiment, one checkpoint, or a statement of difficulty. Produce a theorem, counterexample, or complete obstruction.
 - Report after each checkpoint, including the commit hash, but continue automatically. Do not ask for confirmation to continue.
