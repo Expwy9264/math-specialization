@@ -83,7 +83,59 @@
 
 **尚未判定：** \(\limsup_n(\log_2 R_n)/n\) 为零还是正数。M6 已经否定所有元组的全称命题，但单矩阵二维子类的这个问题仍需独立证明。M19 说明仅增加谱参数数目的计算精度不够；M18 说明任何次指数阶的候选都必须允许某些输入使用 \(2^{n-o(n)}\) 个不同基组。
 
-## 4. 证明中引用的数学文献
+## 4. M20–M45：新构造、严格归约与勘误
+
+**总范围仍与 §3 一致：全局最坏值没有被新的指数阶结论改变。** $R_n,B_n$ 的次指数问题仍开放。下面的构造和归约不得被读成一般 5-局域上界，障碍也不得被读成一般提升下界。
+
+### 4.1 新不变量与可压缩类
+
+- [M20](<20-projective-regular-spectra.md>)、[M21](<21-projective-profile-invariance.md>)、[M23](<23-rotated-regular-chain.md>)、[M25](<25-projective-sos-profile.md>)：射影正则谱有对数阶提升。有界实射影变换保持完整 $(s,m)$ 剖面和公共平方维数 $\beta$；旋转后的三阶块链给出 $(3r-3,2r-3)$，另一个共同三角证书给 $b,s\le2r-1$、单块 $m\le2r^2-r-3$。不能把两种构造的优点合并为 $(2r-1,2r-3)$。
+- [M24](<24-common-rank-two-certificates.md>)：任意 $t\ge4$ 点谱有公共 $(t-1)$ 维加权超平面，每条边至多在其中用两个平方，故 $b,s\le t-1$。**不推出辅助数为 $t-4$**：外积 PSD 因子可有更大张成维数。
+- [M27](<27-strongly-ordered-subset-sums.md>)：强二进权 1-局域子集和共用 $1+n+\binom n2$ 维二次布尔空间，故 $b,s=O(n^2)$。它不扩至一般 1-局域权。
+- [M28](<28-mobius-arithmetic-orbits.md>)：等差谱的全部有限 Möbius 像有 $O(n)$ 提升；区间无极点时 $s,b$ 均与原谱相同。交比证据表明该轨道与射影正则轨道不重合。
+- [M31](<31-symmetric-spectral-classes.md>)：全局置换对称输入至多 $\lfloor(n+2)^2/4\rfloor$ 个不同谱点，对应 $s=O(n^{2/3})$、平衡 $O(n)$，不可能是因子式的最坏候选；$SU(2)$ 与增长的乘积对称仍有指数重数，不能同样压缩。
+- [M34](<34-controlled-sqrt-spectra.md>)：受控二局域根谱 $\{\pm\sqrt{h^2+(c\cdot s)^2}\}$ 的精确结构及其非 1-局域性。代数独立参数使正根 $\mathbb Q$-线性独立，故 $m\ge3$ 时不能等同任何 1-局域子集和谱；这不是其提升尺寸界。
+- [M36 §2–3](<36-inverse-spectrum-and-lipschitz.md>)：半代数参数非实现界及抛物线插删点 Lipschitz 界仍保留：**但其 §1 的块实现与相关上界已撤回，见 M39，不得继续引用。**
+- [M38](<38-generic-coalescence.md>)：碰撞闭包保持固定阶 PSD 尺寸。可把统一上界归约到稠密一般系数集，且极大硬实例有单谱、代数独立、排序稳定的开片；实闭域代数化不降低 PSD 阶。
+- [M42](<42-banded-root-transfer.md>)：任意 $h>0$ 与有限正根集的分带归约。各带若有 $(k_g,m_g)$ 齐次提升，则全根锥有
+  $$S\le6G+6\sum_gk_g,\qquad M\le10G-3+6\sum_gm_g.$$
+  单带等差输入准确恢复 M7 的 $(12n+6,6n-5)$。现在真正未决的是未开根 magnitude 带锥的统一尺寸。
+- [M43](<43-root-folding-bound.md>)：左/右半折叠有 $s(R)-1\le s(E)\le2s(R)+2$，但代数独立正根没有反射对称性，不能把反射折叠无限迭代。
+- [M45](<45-spectral-veronese.md>)：谱平方的张量归约，对称时 $s(A^2)\le s(A)^2$，含零亦适用；一般 Hermitian 对称化后 $s(C^2)\le(2s(C)+2)^2$。反向开方或奇坐标控制仍未证明，不据此推出全局新渐近式。
+
+### 4.2 已证的方法边界与限制性分层
+
+| 结果 | 精确范围，不扩大解释 |
+|---|---|
+| [M22](<22-geometric-shift-obstruction.md>) | 双曲倍增的基平方根有无限双向平移跨度，排除无限平稳平方证书；不是任意函数空间或 LMI 下界。 |
+| [M26](<26-rank-three-information-cap.md>) | 任意正行列缩放归一化的谱松弛分布都有 $2^I\le3$，封顶互信息下界；**不是** $s(E)\le3$。 |
+| [M29](<29-parabolic-rank-one-curves.md>) | 整实秩一曲线的谱顶点数至多 $2\delta$，四阶 $\dim L\le8$ 的秩一轨迹至多 8 点；未排除秩二、dim 9/10 或一般四阶。 |
+| [M30](<30-span-three-pencil-stratum.md>) | 仅 $\dim W=3$ 且铅笔非退化时，谱超越次数至多 $3T_s+O(s)$；在该分层内有 $s=\Omega(\tau^{1/2})$，未处理一般 $w>3$ 的不定核修正。 |
+| [M33](<33-near-arithmetic-degree-obstruction.md>) | 任意小泛型扰动排除 $o(n)$ 次布尔 SOS，不约束一般函数空间或任意 LMI。 |
+| [M35](<35-pauli-moment-gap.md>) | 完整非交换 Pauli 矩扩张存在，使权重 $o(n)$ 截断严格不精确；不把分离推广成任意 PSD 松弛分解的障碍。 |
+| [M37](<37-controlled-root-parity.md>) | 未增广混合根空间为偶函数，非中央下边严格分离；常数符号增强也失败，但其他 $V$、一般 PSD 的判决仍未解决。 |
+| [M40](<40-two-sided-kernel-elimination.md>) | $\dim(U\cap W)\le3$，$u+w\le T_s+3$，且 $\operatorname{trdeg}\le d_s(\min\{u,w\})$；这与 M4/M19 原参数界一致，**没有新的全局改进**。 |
+
+特别地：[M32](<32-polar-rank-profile.md>) 的极提升只给逐提升存在性 $(s,T_s-m-3)$，不给最小辅助数互补或必然平衡。三角形与其极体同为 $(3,0)$，已经排除了先前的错误最小剖面对合。
+
+### 4.3 当前仍未证明的三个直接归约
+
+1. **折半问题。** [M41](<41-half-spectrum-reduction.md>) 把中心对称 1-局域与受控根谱归约为正根的相邻下边列：$c\le b(E)\le c+3+\mathbf1_{0\notin E}$，且 $u\le s(E)\le T_u+3+\mathbf1_{0\notin E}$。它适用于任意 PSD 因子，不是 lower-only 的上界证明。
+2. **Magnitude 带锥。** M42 把根式消掉后留下真正的未开根子锥：需要证明所有 $U_{m,g}$ 的相关 $k_{m,g},m_{m,g}$ 为次指数，才能得到 M34 的一般次指数提升；目前尚未建立。
+3. **单调插值次数。** [M44](<44-monotone-interpolation-reduction.md>) 给出确定性归约
+   $$s(A)=O\!\left((\log t)^3(2\delta(\mathcal R_t,A)-1)\right),\qquad
+   D_n=2^{o(n)}\ \Longrightarrow\ R_n,B_n=2^{o(n)}.$$
+   其中 $D_n$ 是所有至多 5-局域谱相对已知小提升点列的最小严格单调插值次数的共同上界。有限次数存在性已证明，**任何统一的次指数上界目前没有证明**，不能把它写成既定结果。
+
+M45 的平方方向虽给出归约和下界条件，但反向仍需处理 $\sqrt{Q_j(z)}$ 或奇坐标；不能把张量乘积错误解释为开方。
+
+### 4.4 明确的勘误与无效路线
+
+**M36 定理 A 及 $R_{5\lceil t/32\rceil}$ 关系停用。** [M39](<39-diagonal-spectrum-correction.md>) 证明：任意次数至多 $d$ 的布尔多项式，其完整 $\mathbb Q$-线性无关像集至多 $2^d$ 点。因此任意 33 个代数无关实数不可能成为任意位数对角 5-局域 Hermitian 的完整谱。旧构造把张量块算符之和的 Minkowski 和误作并集，是错误的；禁用其 $n_{\min}$ 上界。非对角压缩实现并未因此被判不可能，但尚未证明。
+
+另已排除：普通支撑或互信息下界、对角/小非标量块、少量共同合同对角化基组、光滑统一参数化、固定低次布尔或 Pauli 矩截断，以及仅靠反射折叠反复减半。每项只约束相应见证形式。
+
+## 5. 证明中引用的数学文献
 
 - [Helton–Vinnikov 定理，Hanselka 定理 1](https://arxiv.org/html/1411.1661v1#thmctr1)：只用于内在二维谱体判据的充分性。
 - [Gouveia–Robinson–Thomas，§2–3](https://arxiv.org/html/1305.4600v2#S2)：多边形分解及参数计数对照，M3、M4 写出所用推导。
