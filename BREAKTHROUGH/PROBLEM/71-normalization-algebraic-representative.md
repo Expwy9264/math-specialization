@@ -28,7 +28,7 @@ $$P=\{\pi(z):z\in\mathbb R^N,\ L(z)\succeq0\},\tag{1.1}$$
 $$L(z)=M_0+\sum_{i=1}^Nz_iM_i,\qquad \pi(z)=c+Bz,$$
 $M_i\in\operatorname{Sym}_r$，而 $c,B$ 是实系数。通常较窄的写法
 $$P=\{x\in\mathbb R^2:\exists y,\ M_0+x_1M_1+x_2M_2+\sum_jy_jN_j\succeq0\}$$
-是 (1.1) 的特例。多个 PSD 块可先拼成一个块对角矩阵，因此也包含在 (1.1) 中。
+是 (1.1) 的特例。多个 PSD 块可先拼成一个块对角矩阵，因此也包含在 (1.1) 中；此时 $r$ 是拼块后的总阶，而不是只用各块最大阶理解的尺寸。
 
 若必须回到较窄形式、且不允许把线性等式作为辅助约束，可把 $x=\pi(z)$ 的两个等式分别写成
 $$J(a):=\begin{pmatrix}1&a\\a&0\end{pmatrix}\succeq0,\qquad a=x_i-c_i-B_iz.$$
@@ -230,6 +230,6 @@ $$L=\operatorname{diag}(w_1,\dots,w_k),\qquad
 - [BPR96] S. Basu, R. Pollack, M.-F. Roy, *On the combinatorial and algebraic complexity of quantifier elimination*, J. ACM 43 (1996), 1002–1045。输出多项式次数不依赖输入多项式个数；单块为 $d^{O(m)}$。
 - [BPR06] S. Basu, R. Pollack, M.-F. Roy, *Algorithms in Real Algebraic Geometry*, 2nd ed., Springer, 2006，Algorithm 13.2 (Sampling)。
 - [BR18] S. Basu, M.-F. Roy, *Quantitative Curve Selection Lemma*, arXiv:1803.00505。其 Theorem 5 的证明明确列出 Sampling 输出的实一元表示及次数 $d'=O(d)^k$。https://arxiv.org/abs/1803.00505
-- [H17] §37.6, *Computational and Quantitative Real Algebraic Geometry*, Handbook of Discrete and Computational Geometry 修订稿，pp. 972–973，列出 BPR 量词消去的输出次数 $d^{\prod_iO(k_i)}$。http://www.csun.edu/~ctoth/Handbook/chap37.pdf
+- [H17] §37.1（量词消去定理；§37.6 为算法综述），*Computational and Quantitative Real Algebraic Geometry*, Handbook of Discrete and Computational Geometry 修订稿，pp. 972–973，列出 BPR 量词消去的输出次数 $d^{\prod_iO(k_i)}$。http://www.csun.edu/~ctoth/Handbook/chap37.pdf
 
 本证明没有调用数值计算；所有有限矩阵和多项式编码均按上述精确符号形式处理。
