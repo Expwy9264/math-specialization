@@ -83,7 +83,7 @@
 
 **尚未判定：** \(\limsup_n(\log_2 R_n)/n\) 为零还是正数。M6 已经否定所有元组的全称命题，但单矩阵二维子类的这个问题仍需独立证明。M19 说明仅增加谱参数数目的计算精度不够；M18 说明任何次指数阶的候选都必须允许某些输入使用 \(2^{n-o(n)}\) 个不同基组。
 
-## 4. M20–M47：新构造、严格归约与勘误
+## 4. M20–M49：新构造、严格归约与勘误
 
 **总范围仍与 §3 一致：全局最坏值没有被新的指数阶结论改变。** $R_n,B_n$ 的次指数问题仍开放。下面的构造和归约不得被读成一般 5-局域上界，障碍也不得被读成一般提升下界。
 
@@ -116,6 +116,8 @@
 | [M37](<37-controlled-root-parity.md>) | 未增广混合根空间为偶函数，非中央下边严格分离；常数符号增强也失败，但其他 $V$、一般 PSD 的判决仍未解决。 |
 | [M40](<40-two-sided-kernel-elimination.md>) | $\dim(U\cap W)\le3$，$u+w\le T_s+3$，且 $\operatorname{trdeg}\le d_s(\min\{u,w\})$；这与 M4/M19 原参数界一致，**没有新的全局改进**。 |
 | [M47](<47-three-point-interpolation-classification.md>) | 三节点单调插值由 $\lambda_r$ 精确刻画并可写为实 SDP；Remez 与显式混合幂插值给单侧退化的 $\Theta_u(\log(1/b))$ 次数。另有任意点列的逐间隙证书；均只限插值问题。 |
+| [M48](<48-square-root-separation.md>) | 一局域 $H=\sum_{k=1}^5Z_k$ 给 $s(\sigma H)=4>3=s(\sigma(H^2))$；四量子位含零例同为五边形对三角形。只排除无损开方及统一常数 $c<4/3$，未排除较大或多项式开销。 |
+| [M49](<49-quantitative-interpolation-separation.md>) | 固定正切正多边形节点及整数一局域 $C_n$ 满足 $\delta>N^2/8$，而 M27 给 $s=O(n^2)$。这是插值次数与小提升的分离，不是 $R_n,B_n$ 下界。 |
 
 特别地：[M32](<32-polar-rank-profile.md>) 的极提升只给逐提升存在性 $(s,T_s-m-3)$，不给最小辅助数互补或必然平衡。三角形与其极体同为 $(3,0)$，已经排除了先前的错误最小剖面对合。
 
@@ -138,6 +140,7 @@ M45 的平方方向虽给出归约和下界条件，但反向仍需处理 $\sqrt
 ## 5. 证明中引用的数学文献
 
 - [Helton–Vinnikov 定理，Hanselka 定理 1](https://arxiv.org/html/1411.1661v1#thmctr1)：只用于内在二维谱体判据的充分性。
-- [Gouveia–Robinson–Thomas，§2–3](https://arxiv.org/html/1305.4600v2#S2)：多边形分解及参数计数对照，M3、M4 写出所用推导。
+- [Gouveia–Robinson–Thomas，§2–3，Example 3.2、Theorem 3.4](https://arxiv.org/html/1305.4600v2#S3)：多边形分解及参数计数对照，M3、M4 写出所用推导；M48 使用三、五、六边形的精确 PSD 秩。
 - [Kothari–Lin，§1.2、§3](https://arxiv.org/html/2612.02300v2#S1.SS2)：坐标子集上的正性检验方法；M5、M6 独立给出本题用到的估计。
 - [Kwan–Sauermann–Zhao 定理 1.3](https://arxiv.org/html/2006.08836#S1.Thmthm3)：只用于圆内接多边形的 \(24\sqrt t\) 对角提升上界。
+- [Kovrijkine，arXiv:math/0012186v1，第 5 页](https://arxiv.org/pdf/math/0012186)：单位区间 Remez 常数形式；M47 仿射缩放后用于插值导数的逐间隙证书。
