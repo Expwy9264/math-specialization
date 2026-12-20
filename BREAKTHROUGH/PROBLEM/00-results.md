@@ -141,7 +141,7 @@
 | [M76](<76-rank-s-factor-budget.md>) | 推广到任意阶：同一因子量词下 $R\le(s-1)t$，加权秩缺陷 $\ge(s-3)t$，且 $s\ge4$ 时至少 $t$ 个因子秩 $\le s-3$。三角垫块全部取等，$s\ge6$ 可无秩一因子；说明高阶只能按非最大秩/缺陷收费。 |
 | [M77](<77-cross-layer-cubic-obstruction.md>) | 均匀权下 $(|x|-2)(|x|-3)$ 是全谱相邻下边，但整个布尔立方体上不能写成三次函数平方和；42阶对偶矩阵与 $G(Q)=-1/4$ 精确成立。这只否定统一 $P_3$ 拼接空间，层增强或任意 PSD 不受限。 |
 | [M78](<78-query-interface-no-go.md>) | 对角至多 5-局域 $A$ 的谱函数 $f$ 至多 5 次，任一仿射谱矩拉回至多 10 次，故 $\sup$ 近似次数一致至多 10，不能对这些边松弛函数应用近似次数/有界误差查询下界。阈值化与非对角 oracle 未解决。 |
-| [M79](<79-multiband-psd-separation.md>) | 真实二局域完整输入有完整 magnitude/根锥的线性阶提升，但某个合法真根带及其未开根子锥的**任意**实对称 PSD 提升阶至少 $2^{q/4-o(q)}$，任意辅助数。AKW 一族子带 Henle 多夫分离阻碍“完整小则全带小”的黑盒路线；难子谱未被短局域实现，故非 $R_n,B_n$ 下界。 |
+| [M79](<79-multiband-psd-separation.md>) | 真实二局域完整输入有完整 magnitude/根锥的线性阶提升，但某个合法真根带及其未开根子锥的**任意**实对称 PSD 提升阶至少 $2^{q/4-o(q)}$，任意辅助数。AKW 的一族子带 Hausdorff 分离阻碍“完整小则全带小”的黑盒路线；难子谱未被短局域实现，故非 $R_n,B_n$ 下界。 |
 | [M69](<69-projective-field-and-condition.md>) | 有理 Möbius 变换保持可采用的总系数域 $E/F$；新增二量子位 $B_t=A(I-tA)^{-1}$ 例，$\kappa\to\infty$ 而 PSD 阶恒定，排除纯条件数下界。M21 的阶不变性本身不重复计新。 |
 | [M70](<70-selective-cones-and-hadamard.md>) | 输出线性可选的抛物线子锥仅为全面、零面及至多两点；两点截面可由原 LMI 加一阶取得，≥3点真子锥不可选。另有满秩 $N_k$ 而 $N_k\circ N_k$ 有二阶 PSD 分解，封死一般 Hadamard 反向尺寸函数，均非全局界。 |
 | [M71](<71-normalization-algebraic-representative.md>) | 任意全维实多边形若有序 $r$ 实 PSD 提升，可有同阶 Slater 代表，其全局系数共域 $E=F(\alpha)$ 且 $[E:F]=\exp(O(r^6\log r))$，与面数无关。单支撑额外扩域为 $\exp(O(r^2\log r))$；全体合成仍含面数，无渐近结论。 |
