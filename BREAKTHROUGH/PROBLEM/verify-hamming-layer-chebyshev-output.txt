@@ -1,0 +1,14 @@
+PASS m=4 n=8 k=1 delta=1/10 distinct_values=25 zeros=52
+PASS m=4 n=8 k=2 delta=1/10 distinct_values=25 zeros=52
+PASS m=5 n=10 k=1 delta=1/12 distinct_values=36 zeros=125
+PASS m=5 n=10 k=2 delta=1/12 distinct_values=36 zeros=200
+PASS m=5 n=10 k=3 delta=1/12 distinct_values=36 zeros=125
+PASS m=6 n=12 k=1 delta=1/14 distinct_values=49 zeros=261
+PASS m=6 n=12 k=3 delta=1/14 distinct_values=49 zeros=625
+PASS m=6 n=12 k=4 delta=1/14 distinct_values=49 zeros=261
+PASS m=7 n=14 k=1 delta=1/16 distinct_values=64 zeros=490
+PASS m=7 n=14 k=3 delta=1/16 distinct_values=64 zeros=2450
+PASS m=7 n=14 k=5 delta=1/16 distinct_values=64 zeros=490
+PASS m=8 n=16 k=1 delta=1/18 distinct_values=81 zeros=848
+PASS m=8 n=16 k=4 delta=1/18 distinct_values=81 zeros=8036
+PASS m=8 n=16 k=6 delta=1/18 distinct_values=81 zeros=848
