@@ -83,7 +83,7 @@
 
 **尚未判定：** \(\limsup_n(\log_2 R_n)/n\) 为零还是正数。M6 已经否定所有元组的全称命题，但单矩阵二维子类的这个问题仍需独立证明。M19 说明仅增加谱参数数目的计算精度不够；M18 说明任何次指数阶的候选都必须允许某些输入使用 \(2^{n-o(n)}\) 个不同基组。
 
-## 4. M20–M52：新构造、严格归约与勘误
+## 4. M20–M54：新构造、严格归约与勘误
 
 **总范围仍与 §3 一致：全局最坏值没有被新的指数阶结论改变。** $R_n,B_n$ 的次指数问题仍开放。下面的构造和归约不得被读成一般 5-局域上界，障碍也不得被读成一般提升下界。
 
@@ -121,6 +121,8 @@
 | [M50](<50-rational-monotone-reduction.md>) | 无极点严格单调有理插值 $F=f/g$ 有逐输入精确阶界 $s(F(X))\le d^3(2r-1)$，$r=\max\{\deg f,\deg g\}$；三点平台可用一次 Möbius 绕过 M46，但一般低双次数未由该定理提供。 |
 | [M51](<51-rational-curvature-obstruction.md>) | 对同一正切底座和强二进一局域谱，中央二阶差商交替迫使 $r\ge N/18+2/3$，而 M27 仍有 $s=O(n^2)$。因此 M50 的统一 $2^{o(n)}$ 有理次数也不存在；不是一般 LMI 下界。 |
 | [M52](<52-band-model-classification.md>) | 固定两三矩/$3\times3$ Hankel 模型精确 iff $R\le K\le r_1+r_2$；$K>r_1+r_2$ 有完整伪矩构造，带数增益至多二倍。只分类该模型；真实 magnitude 子锥尺寸仍开放。 |
+| [M53](<53-rational-four-point-obstruction.md>) | 固定双次数有理函数对异号分段常值有正逼近误差；三量子位二局域四点谱随内外比趋 $1$ 而迫使双次数无界。即使固定 $n=3$ 也无统一有理次数，仍非 LMI 下界。 |
+| [M54](<54-povm-rank-caps.md>) | 行缩放后的 POVM 证书满足 $B_4'\le\operatorname{rank}P$ 与 $B_3'\le(\operatorname{rank}P)^2$；谱松弛秩至多 $3$，故分别封顶 $3,9$，不能产生增长下界。 |
 
 特别地：[M32](<32-polar-rank-profile.md>) 的极提升只给逐提升存在性 $(s,T_s-m-3)$，不给最小辅助数互补或必然平衡。三角形与其极体同为 $(3,0)$，已经排除了先前的错误最小剖面对合。
 
@@ -147,3 +149,4 @@ M45 的平方方向虽给出归约和下界条件，但反向仍需处理 $\sqrt
 - [Kothari–Lin，§1.2、§3](https://arxiv.org/html/2612.02300v2#S1.SS2)：坐标子集上的正性检验方法；M5、M6 独立给出本题用到的估计。
 - [Kwan–Sauermann–Zhao 定理 1.3](https://arxiv.org/html/2006.08836#S1.Thmthm3)：只用于圆内接多边形的 \(24\sqrt t\) 对角提升上界。
 - [Kovrijkine，arXiv:math/0012186v1，第 5 页](https://arxiv.org/pdf/math/0012186)：单位区间 Remez 常数形式；M47 仿射缩放后用于插值导数的逐间隙证书。
+- [Lee–Wei–de Wolf，Definitions 18、20、23、25，Theorems 19、24](https://arxiv.org/html/1407.4308v1)：M54 所用 $B_3,B_4$ 及行缩放版本的原始定义；封顶证明由本文给出，不将证书的上界误作 PSD 秩上界。
