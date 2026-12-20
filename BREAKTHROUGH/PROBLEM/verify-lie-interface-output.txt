@@ -1,0 +1,10 @@
+n=2: spectrum=[-2, 0, 2]; distinct=3; local algebra dimension=4
+n=3: spectrum=[-3, -1, 1, 3]; distinct=4; local algebra dimension=4
+n=4: spectrum=[-4, -2, 0, 2, 4]; distinct=5; local algebra dimension=4
+n=5: spectrum=[-5, -3, -1, 1, 3, 5]; distinct=6; local algebra dimension=4
+n=6: spectrum=[-6, -4, -2, 0, 2, 4, 6]; distinct=7; local algebra dimension=4
+n=7: spectrum=[-7, -5, -3, -1, 1, 3, 5, 7]; distinct=8; local algebra dimension=4
+n=8: spectrum=[-8, -6, -4, -2, 0, 2, 4, 6, 8]; distinct=9; local algebra dimension=4
+n=9: spectrum=[-9, -7, -5, -3, -1, 1, 3, 5, 7, 9]; distinct=10; local algebra dimension=4
+n=10: spectrum=[-10, -8, -6, -4, -2, 0, 2, 4, 6, 8, 10]; distinct=11; local algebra dimension=4
+all interface-normalization checks passed
