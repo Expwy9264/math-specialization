@@ -1,0 +1,10 @@
+Exact algebraic degrees delta(m,n,r) (Hiep/NRS formula), n=3..10
+n= 3: max delta = 6, at (m,r)=(2, 2); log2(delta)=2.5850; rank-sensitive log2 bound=17.0947; elementary chart log2 bound=14.2647
+n= 4: max delta = 42, at (m,r)=(5, 2); log2(delta)=5.3923; rank-sensitive log2 bound=26.0196; elementary chart log2 bound=22.1895
+n= 5: max delta = 290, at (m,r)=(6, 3); log2(delta)=8.1799; rank-sensitive log2 bound=31.7744; elementary chart log2 bound=31.6993
+n= 6: max delta = 5184, at (m,r)=(10, 3); log2(delta)=12.3399; rank-sensitive log2 bound=43.8692; elementary chart log2 bound=42.7940
+n= 7: max delta = 99596, at (m,r)=(12, 4); log2(delta)=16.6038; rank-sensitive log2 bound=51.2090; elementary chart log2 bound=55.4737
+n= 8: max delta = 4763094, at (m,r)=(18, 4); log2(delta)=22.1835; rank-sensitive log2 bound=66.4737; elementary chart log2 bound=69.7384
+n= 9: max delta = 229154976, at (m,r)=(21, 5); log2(delta)=27.7717; rank-sensitive log2 bound=75.3985; elementary chart log2 bound=85.5880
+n=10: max delta = 27161730960, at (m,r)=(27, 5); log2(delta)=34.6609; rank-sensitive log2 bound=93.8331; elementary chart log2 bound=103.0226
+All elementary constants checked up to n=30.
