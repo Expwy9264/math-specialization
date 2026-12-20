@@ -1,0 +1,44 @@
+== 1. AP segment lemma: L=3..200 ==
+PASS: every L=3..200 gives exactly {0,...,L-1} with c_j >= sum_{i<j} c_i.
+
+== 2. AP band complexity and M79 lacunarity bounds ==
+q= 2: beta_s= 3.2579e-01, implied run lower= 0.0000e+00, log2=  -inf, q/4= 0.50
+q= 3: beta_s= 3.8155e-01, implied run lower= 0.0000e+00, log2=  -inf, q/4= 0.75
+q= 4: beta_s= 4.4164e-01, implied run lower= 0.0000e+00, log2=  -inf, q/4= 1.00
+q= 5: beta_s= 5.0998e-01, implied run lower= 0.0000e+00, log2=  -inf, q/4= 1.25
+q= 6: beta_s= 5.8932e-01, implied run lower= 0.0000e+00, log2=  -inf, q/4= 1.50
+q= 7: beta_s= 6.8221e-01, implied run lower= 0.0000e+00, log2=  -inf, q/4= 1.75
+q= 8: beta_s= 7.9133e-01, implied run lower= 0.0000e+00, log2=  -inf, q/4= 2.00
+q= 9: beta_s= 9.1968e-01, implied run lower= 0.0000e+00, log2=  -inf, q/4= 2.25
+q=10: beta_s= 1.0707e+00, implied run lower= 5.3587e-04, log2=-10.87, q/4= 2.50
+q=11: beta_s= 1.2486e+00, implied run lower= 1.7262e-03, log2= -9.18, q/4= 2.75
+q=12: beta_s= 1.4580e+00, implied run lower= 2.9356e-03, log2= -8.41, q/4= 3.00
+q=13: beta_s= 1.7045e+00, implied run lower= 4.1937e-03, log2= -7.90, q/4= 3.25
+q=14: beta_s= 1.9950e+00, implied run lower= 5.5276e-03, log2= -7.50, q/4= 3.50
+q=15: beta_s= 2.3371e+00, implied run lower= 6.9641e-03, log2= -7.17, q/4= 3.75
+q=16: beta_s= 2.7402e+00, implied run lower= 8.5306e-03, log2= -6.87, q/4= 4.00
+q=17: beta_s= 3.2153e+00, implied run lower= 1.0256e-02, log2= -6.61, q/4= 4.25
+q=18: beta_s= 3.7754e+00, implied run lower= 1.2173e-02, log2= -6.36, q/4= 4.50
+q=19: beta_s= 4.4357e+00, implied run lower= 1.4315e-02, log2= -6.13, q/4= 4.75
+q=20: beta_s= 5.2144e+00, implied run lower= 1.6724e-02, log2= -5.90, q/4= 5.00
+large q=40: log2(run lower)=-1.80, q/4=10.00, gap=11.80
+large q=60: log2(run lower)=2.49, q/4=15.00, gap=12.51
+large q=80: log2(run lower)=6.99, q/4=20.00, gap=13.01
+large q=100: log2(run lower)=11.59, q/4=25.00, gap=13.41
+large q=140: log2(run lower)=20.99, q/4=35.00, gap=14.01
+
+== 2b. Restricted run-complexity family counts ==
+PASS: exact counts of subsets with <=r intervals meet C(s+1,2r) for s=3..10.
+
+== 3. Superincreasing controlled-root multi-band lift checks ==
+binary 2^j j=0..12: m=13, strict=True , |E|=4096, |U|=4096, G=12, (S,M)<=(960,387), direct |sigma|<=2^m=8192
+ternary 3^j j=0..9: m=10, strict=True , |E|=512, |U|=512, G=9, (S,M)<=(564,213), direct |sigma|<=2^m=1024
+weak equality [1,1,2,4,8,16,32,64]: m= 8, strict=False, |E|=65, |U|=65, G=7, (S,M)<=(360,127), direct |sigma|<=2^m=256
+strict [1,2,4,8,16,32,64]: m= 7, strict=True , |E|=64, |U|=64, G=6, (S,M)<=(276,93), direct |sigma|<=2^m=128
+strict [1,3,7,15,31,62]: m= 6, strict=True , |E|=32, |U|=32, G=5, (S,M)<=(204,65), direct |sigma|<=2^m=64
+
+== 4. Explicit example m=4, c=(1,2,4,8), h=1 ==
+c=[1, 2, 4, 8], A_1..A_3=[1, 3, 7], c_3=8 < 3A_3-2c_0=19: M61 strong condition fails.
+example c=(1,2,4,8): m= 4, strict=True , |E|=8, |U|=8, G=3, (S,M)<=(96,27), direct |sigma|<=2^m=16
+
+All checks passed.
