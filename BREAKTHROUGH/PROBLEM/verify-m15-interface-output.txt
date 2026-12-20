@@ -1,0 +1,31 @@
+== 1. Four-edge block rank obstruction ==
+W_I =
+⎡1  1  0 ⎤
+⎢        ⎥
+⎢1  3  2 ⎥
+⎢        ⎥
+⎢1  5  6 ⎥
+⎢        ⎥
+⎣1  7  12⎦
+rank(W_I) = 3
+rank([W_I | e_2]) = 4
+Cross Gram between blocks = c^2 I_r with c^2 = 1/8
+Coherence bound c^2 = 1/(2r) exactly holds for r = 4
+rank([W_I | c^2 e_2]) = 4
+
+== 2. Fixed-point scaling min_M max(M, sqrt(ceil(N/M))) ==
+N=   1000: best M=   10, value=10.000000, N^(1/3)=10.000000, ratio=1.000000
+N=  10000: best M=   21, value=21.840330, N^(1/3)=21.544347, ratio=1.013738
+N= 100000: best M=   46, value=46.626173, N^(1/3)=46.415888, ratio=1.004530
+N=1000000: best M=  100, value=100.000000, N^(1/3)=100.000000, ratio=1.000000
+
+== 3. Conditional phase diagram ==
+alpha=1/3, gamma=2/3: lambda=1/3
+alpha=2/5, gamma=3/5: lambda=1/3
+alpha=1/2, gamma=1/2: lambda=1/3
+2alpha+gamma=1: alpha=1/4, gamma=1/2: lambda=1/4
+2alpha+gamma=1: alpha=1/3, gamma=1/3: lambda=1/4
+2alpha+gamma=1: alpha=2/5, gamma=1/5: lambda=1/4
+Example beating 1/3: alpha=2/5, gamma=1/5, lambda=1/4
+
+All checks passed.
