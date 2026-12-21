@@ -1,0 +1,5 @@
+PASS constants: c=2^-10000 and n0=2^10000 are consistent
+PASS sampling: exhaustive hypergeometric union bound for n<=9
+PASS affine dimension: full rank for the explicit examples n=3,...,6
+PASS weighted lemma: two-point, full decomposition, Schatten and tail checks
+ALL CHECKS PASSED
