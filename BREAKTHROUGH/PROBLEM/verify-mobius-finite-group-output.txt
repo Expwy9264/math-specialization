@@ -1,0 +1,11 @@
+PASS: all rotation/reversal edge signs for 3 <= n <= 30
+PASS: exhaustive stable-minor sign audit for 3 <= n <= 8
+PASS: tau(x)=1/x fixes two vertices and is not a sorted reversal
+PASS: no sorted-reversing Moebius symmetry exists (T(1)=5, not 1/2)
+PASS: RLC=D1 L D2, det L=0, rank L=5
+Nonzero 5x5 minor (delete last row and column): (-15*sqrt(3) + 2*sqrt(30) + 5*sqrt(15))/3
+PASS: L=UV^T and all 36 double-rank-one slack identities
+PASS: complete order-5 pencil, three auxiliaries, all six edge forms
+PASS: exact centroid fibre and positive Slater LDL
+Slater LDL diagonal: [23/8, 23/12 - (4 + 15*sqrt(2) + 16*sqrt(10))**2/3726, (-100843 + 2099*sqrt(10) + 21180*sqrt(2) + 27258*sqrt(5))/(27*(-8231 + 240*sqrt(2) + 256*sqrt(10) + 1920*sqrt(5))), (-248022137*sqrt(5) - 35889715*sqrt(2) - 431317*sqrt(10) + 609840584)/(-406127478*sqrt(5) - 143494260*sqrt(2) + 4114843*sqrt(10) + 1107255373), 140*(-4027770564730583*sqrt(5) - 1150390774437679*sqrt(10) + 2530884798840395*sqrt(2) + 9065105085282731)/(-522468440235757903*sqrt(5) - 131474715432491360*sqrt(2) + 52197372643994461*sqrt(10) + 1189174476421049752)]
+ALL EXACT CHECKS PASSED
