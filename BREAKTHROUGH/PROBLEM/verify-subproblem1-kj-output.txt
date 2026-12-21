@@ -1,0 +1,5 @@
+All exact checks passed.
+point orders d=1..7: [2, 2, 3, 3, 3, 4, 4]
+disk eigenvalues: [1 - sqrt(x**2 + y**2), sqrt(x**2 + y**2) + 1]
+counterexample lift eigenvalues: [t, -t - sqrt(4*t**2 - 4*t*x + x**2 + y**2) + 1, -t + sqrt(4*t**2 - 4*t*x + x**2 + y**2) + 1]
+counterexample determinant: -t*(3*t**2 - 4*t*x + 2*t + x**2 + y**2 - 1)
