@@ -1,0 +1,3 @@
+disk+point: boundary degree 4 <= 9; RZ/interior test fails as required
+crosspolytope check: D = 8 , direct order = 2^k = 16 > universal lifted order 2D-1 = 15
+all exact checks passed
