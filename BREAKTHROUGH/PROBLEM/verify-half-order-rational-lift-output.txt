@@ -1,0 +1,18 @@
+
+=== seven-root nonsplit example ===
+t,r,D,L,order,aux = (7, 5, 2, 1, 5, 4)
+h(T) = T**6 - 2*T**5 - 2*T**4 + 12*T**3 - 9*T**2 - 22*T + 30
+max relative weight error = 3.556228746340942e-14
+max interpolation / SOS / basis / slack errors = (4.951594689828198e-14, 1.3642420526593924e-12, 1.9155510511126295e-13, 2.730615733526065e-10)
+Slater/random minimum eigenvalue = 0.0013521962772532277
+max convex-coordinate / pencil errors = (3.302913498259841e-14, 6.402842700481415e-09)
+PASS
+
+=== six-root even-r example ===
+t,r,D,L,order,aux = (6, 4, 2, 0, 5, 3)
+h(T) = 191823073*T**4/50000000 - 2073938547*T**2/100000000 + 692364129/20000000
+max relative weight error = 7.25665275301751e-09
+max interpolation / SOS / basis / slack errors = (1.4210854715202004e-14, 8.526512829121202e-14, 8.237854842718662e-14, 9.095391106939132e-12)
+Slater/random minimum eigenvalue = 0.00517392783190428
+max convex-coordinate / pencil errors = (1.176836406102666e-14, 1.3387762010097504e-09)
+PASS
