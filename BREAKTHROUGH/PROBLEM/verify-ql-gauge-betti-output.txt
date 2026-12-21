@@ -1,0 +1,10 @@
+Betti/Chern closed forms: verified for 2 <= m <= 60.
+N_q monotonicity and QL dimension arithmetic: verified for 3 <= q <= 200, 3 <= s <= 40.
+order 5 thresholds (r, bound): [(1, 5033), (2, 2585), (3, 66436)] ; best = 2585.
+order 6 thresholds (r, bound): [(1, 1825823), (2, 66677), (3, 1793984), (4, 25560219)] ; best = 66677.
+M80 order-5/order-6 minima: 5122 / 89058.
+Rectangular Cholesky-Betti order-5 minimum: 5033.
+order-4 QL bound: 52; with M110 rank-one bound: 50.
+Maximum QL Gram error: 2.2579088260925826e-14
+Maximum QL strict-upper-triangle error: 2.0439310065312992e-15
+All assertions passed.
