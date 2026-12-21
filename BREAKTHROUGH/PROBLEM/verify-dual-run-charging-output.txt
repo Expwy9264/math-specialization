@@ -1,0 +1,10 @@
+cyclic subsets checked: 4088
+kappa(5,2)=9, N(9)=2464, C(5,1)=121
+M116 rectangular order-5 bound: 5033
+triangular, before run correction: 2585
+run-corrected order-5 bound: 2584
+r=1 order-5 branch: 5032
+M80 order-5 bound: 5122
+M4 order-5 bound: 32768
+maximum upper-triangular QR residual: 1.692e-15
+all exact arithmetic, cyclic-run, and QR assertions passed
