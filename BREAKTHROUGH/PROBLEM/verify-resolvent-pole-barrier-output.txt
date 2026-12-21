@@ -1,0 +1,7 @@
+partial-fraction block passed; cumulative checks = 91
+even-boundary block passed; cumulative checks = 247
+odd-boundary block passed; cumulative checks = 403
+large-t sign block passed; cumulative checks = 421
+PASS: 421 exact algebraic checks
+Verified: Cauchy basis, R degrees/leaders, even next-to-leading obstruction,
+          odd endpoint/Lagrange obstruction, and strict large-t sign obstruction.
