@@ -1,0 +1,6 @@
+verified: explicit A is 2-local, real symmetric, chi is irreducible
+chi(A) = T**4 - T**3 - 53*T**2 + 54*T + 390
+Disc = 8111108952 (non-square), Galois group = S4 (order 24)
+verified: (4,1) Hankel scaling H_c, inverse substitution, u_3/c entry
+verified: all 6 transpositions flip delta; all even permutations fix it
+Pauli expansion coefficients: {'II': 1/4, 'IX': -2, 'IZ': -9/4, 'XI': -3, 'XX': 0, 'XZ': 0, 'YY': -2, 'ZI': 3/4, 'ZX': 2, 'ZZ': 1/4}
