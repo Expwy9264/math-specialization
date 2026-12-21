@@ -1,0 +1,5 @@
+PASS: 4 ordered spectra; slack, root, Hankel and Slater checks
+PASS: repeated characteristic polynomials with t=3,2,1
+PASS: rational-entry Hermitian matrix with nonrational spectrum
+PASS: exact two-point/point LMI grid equivalence
+PASS: order-three four-by-four determinant identity
