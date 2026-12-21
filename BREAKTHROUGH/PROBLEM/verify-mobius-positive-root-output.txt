@@ -1,0 +1,8 @@
+PASS: four-point involution, det L=0, rank L=3, L=UV^T
+PASS: all 16 double-rank-one slack identities
+PASS: exact order-3 pencil, one auxiliary, all four edge forms
+PASS: two exact convex-combination fibers and Slater LDL
+Slater LDL diagonal: [19/2, 36/19, 75/32]
+PASS: non-reflection six-point orbit, RLC=D1 L D2
+det(R) det(C) = -1 ; positive diagonal product nonzero = True
+ALL EXACT CHECKS PASSED
