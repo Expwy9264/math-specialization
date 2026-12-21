@@ -1,0 +1,10 @@
+t= 4: direct k=2, shared-range dim=1, obstruction pairing=2; swapped k=1 branch verified
+t= 5: direct k=3, shared-range dim=2, obstruction pairing=2; swapped k=1 branch verified
+t= 6: direct k=4, shared-range dim=3, obstruction pairing=2; swapped k=1 branch verified
+t= 7: direct k=5, shared-range dim=4, obstruction pairing=2; swapped k=1 branch verified
+t= 8: direct k=6, shared-range dim=5, obstruction pairing=2; swapped k=1 branch verified
+t= 9: direct k=7, shared-range dim=6, obstruction pairing=2; swapped k=1 branch verified
+t=10: direct k=8, shared-range dim=7, obstruction pairing=2; swapped k=1 branch verified
+t=11: direct k=9, shared-range dim=8, obstruction pairing=2; swapped k=1 branch verified
+t=12: direct k=10, shared-range dim=9, obstruction pairing=2; swapped k=1 branch verified
+All exact checks passed for 4 <= t <= 12.
