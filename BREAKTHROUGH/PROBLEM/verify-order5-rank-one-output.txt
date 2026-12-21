@@ -1,0 +1,10 @@
+m=2: chi=-4, total_Betti=8, order-3 bound=4
+m=3: chi=24, total_Betti=24, order-4 bound=12
+m=4: chi=-56, total_Betti=64, order-5 bound=32
+m=5: chi=188, total_Betti=188, order-6 bound=94
+m=6: chi=-540, total_Betti=552, order-7 bound=276
+m=7: chi=1648, total_Betti=1648, order-8 bound=824
+m=8: chi=-4912, total_Betti=4928, order-9 bound=2464
+order-5: chi=-56, b3=60, Smith component bound=64/2=32
+general-polygon comparison C(5,1)=(3^5-1)/2=121
+All exact arithmetic checks passed.
