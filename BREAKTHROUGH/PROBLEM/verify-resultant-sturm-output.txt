@@ -1,0 +1,3 @@
+PASS exact spectrum/repeated-root/boundary checks: 738
+PASS non-diagonal real/complex Hermitian checks: 90
+PASS formal (D,D) Sylvester convention and displayed vertex example
