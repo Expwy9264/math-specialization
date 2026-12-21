@@ -83,7 +83,7 @@
 
 **尚未判定：** \(\limsup_n(\log_2 R_n)/n\) 为零还是正数。M6 已经否定所有元组的全称命题，但单矩阵二维子类的这个问题仍需独立证明。M19 说明仅增加谱参数数目的计算精度不够；M18 说明任何次指数阶的候选都必须允许某些输入使用 \(2^{n-o(n)}\) 个不同基组。
 
-## 4. M20–M129：新构造、严格归约与勘误
+## 4. M20–M130：新构造、严格归约与勘误
 
 **总范围仍与 §3 一致：全局最坏值没有被新的指数阶结论改变。** $R_n,B_n$ 的次指数问题仍开放。下面的构造和归约不得被读成一般 5-局域上界，障碍也不得被读成一般提升下界。
 
@@ -230,3 +230,7 @@ M45 的平方方向虽给出归约和下界条件，但反向仍需处理 $\sqrt
 - [de Klerk–Vallentin，arXiv:1507.03549v2，Theorem 1.1](https://arxiv.org/html/1507.03549v2#S1.Thmdefin1)：M62 所用 GLS 鲁棒 SDP 弱优化条件与可行有理近似；不是仅凭有理性或小阶即可得到的算法。
 - [Basu–Pollack–Roy，BPR 定量量词消去与 Sampling](https://arxiv.org/abs/1803.00505)：M71 使用的 $F$ 系数保留及实一元表示 $O(d)^N$ 次数；[Quantitative Curve Selection Lemma](https://arxiv.org/pdf/1803.00505) 的 Sampling 输出形式已核。合成多项式顶点/面见证会另引入面数。
 - [Lee–Wei–de Wolf，Definitions 18、20、23、25，Theorems 19、24](https://arxiv.org/html/1407.4308v1)：M54 所用 $B_3,B_4$ 及行缩放版本的原始定义；封顶证明由本文给出，不将证书的上界误作 PSD 秩上界。
+
+### 4.5 四个题面子问题的最终统一答案
+
+[M130](130-four-subquestions-final.md) 将 M124–M129 的结果按题面 §4–§6 的量词统一：$K_J$ 的谱体性反例与完整尺寸分类、$K_M^{(2)}$ 的显式描述和完整有限尺寸判据、所有 5-局域元组不存在一致次指数 LMI，以及区间/点的精确尺寸和端点条目公式。四问题账本 `research/problem-m-four` 的总目标已经通过 gate：**PROVED #26. The argument was checked by: model.** 这并不表示相关的单矩阵 $R_n/B_n$ 次指数问题已解决。
