@@ -1,0 +1,5 @@
+PASS: dense-core order formula for 3 <= u <= t <= 300
+PASS: exact point-addition and auxiliary recurrences (q <= 100)
+PASS: 251188 multiway join partitions through t = 60
+PASS: double-polar auxiliary involution
+PASS: R4 cross ratio and 944 exact Möbius invariance cases
