@@ -1,0 +1,23 @@
+spectrum: [-3, -1, 0, 2, 5]
+  D,L,rank(A),nullity = (0, 1, 3, 2)
+  D,L,rank(A),nullity = (1, 0, 4, 1)
+  exact checks: 35
+spectrum: [-4, -2, -1, 1, 3, 6]
+  D,L,rank(A),nullity = (0, 2, 3, 3)
+  D,L,rank(A),nullity = (1, 1, 4, 2)
+  D,L,rank(A),nullity = (2, 0, 5, 1)
+  exact checks: 52
+spectrum: [-5, -3, -1, 0, 2, 4, 7]
+  D,L,rank(A),nullity = (0, 3, 3, 4)
+  D,L,rank(A),nullity = (1, 2, 4, 3)
+  D,L,rank(A),nullity = (2, 1, 5, 2)
+  D,L,rank(A),nullity = (3, 0, 6, 1)
+  exact checks: 72
+spectrum: [-6, -4, -2, -1, 1, 3, 5, 8]
+  D,L,rank(A),nullity = (0, 4, 3, 5)
+  D,L,rank(A),nullity = (1, 3, 4, 4)
+  D,L,rank(A),nullity = (2, 2, 5, 3)
+  D,L,rank(A),nullity = (3, 1, 6, 2)
+  D,L,rank(A),nullity = (4, 0, 7, 1)
+  exact checks: 95
+PASS: 254 exact checks; all edges, all D, and both parities
