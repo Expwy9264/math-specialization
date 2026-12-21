@@ -1,0 +1,31 @@
+== M7 homogeneous lifts (LP sanity) ==
+  L= 4, k=2, #ineq=4, #aux=0, vertices_feasible=True, max_support_error=1.78e-15
+  L= 8, k=3, #ineq=6, #aux=1, vertices_feasible=True, max_support_error=7.11e-15
+  L=16, k=4, #ineq=8, #aux=2, vertices_feasible=True, max_support_error=2.84e-14
+== Exact quotient/facet identities ==
+  P=t**2: quotient coeffs nonnegative, all facet identities exact
+  P=t**3: quotient coeffs nonnegative, all facet identities exact
+  P=t**4: quotient coeffs nonnegative, all facet identities exact
+  P=t**5: quotient coeffs nonnegative, all facet identities exact
+  P=1+2*t**3+t**5: quotient coeffs nonnegative, all facet identities exact
+  P=7+t**2+t**3: quotient coeffs nonnegative, all facet identities exact
+  P=t**3+t**2-5: quotient coeffs nonnegative, all facet identities exact
+== Transfer lift (LP sanity) ==
+  L=4, P=t**3: d=3, order=20 (=20), vars=7, vertices_feasible=True, max_support_error=2.22e-16
+  L=4, P=t**5: d=5, order=36 (=36), vars=11, vertices_feasible=True, max_support_error=2.18e-11
+  L=8, P=t**3: d=3, order=30 (=30), vars=12, vertices_feasible=True, max_support_error=1.89e-10
+  L=8, P=t**5: d=5, order=54 (=54), vars=20, vertices_feasible=True, max_support_error=2.38e-07
+  L=4, P=7+t**2+t**3: d=3, order=20 (=20), vars=7, vertices_feasible=True, max_support_error=0.00e+00
+== Local 5-local family checks ==
+  n=4, P=t**3: |spectrum|=16, max Pauli-Z weight=3 <= d=3
+  n=4, P=t**5: |spectrum|=16, max Pauli-Z weight=4 <= d=5
+  n=5, P=t**3: |spectrum|=32, max Pauli-Z weight=3 <= d=3
+  n=5, P=t**5: |spectrum|=32, max Pauli-Z weight=5 <= d=5
+  n=4, P=1+2*t**3+t**5: |spectrum|=16, max Pauli-Z weight=4 <= d=5
+  order/aux table for strict superincreasing 1-local base (n>=2):
+    d=1: order <= 2n*(2d-1) = 2n, aux <= (2d-1)(n-2)+(2d-2) = 1n-2
+    d=2: order <= 2n*(2d-1) = 6n, aux <= (2d-1)(n-2)+(2d-2) = 3n-4
+    d=3: order <= 2n*(2d-1) = 10n, aux <= (2d-1)(n-2)+(2d-2) = 5n-6
+    d=4: order <= 2n*(2d-1) = 14n, aux <= (2d-1)(n-2)+(2d-2) = 7n-8
+    d=5: order <= 2n*(2d-1) = 18n, aux <= (2d-1)(n-2)+(2d-2) = 9n-10
+ALL CHECKS PASSED
