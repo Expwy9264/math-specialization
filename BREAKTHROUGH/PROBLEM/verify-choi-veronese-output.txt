@@ -1,0 +1,7 @@
+N_s closed form agrees with M115 for 3 <= s <= 40.
+Dominance and simplified total bound checked for every allowed k, s <= 40.
+Low-rank symbolic inner-product identity: OK.
+High-rank symbolic inner-product identity: OK.
+order 5: M80 = 5122, new total bound = 5033
+order 4 formula (not new): 52; M110 substitution gives 50; existing V(4) <= 12 is stronger.
+All exact checks passed.
