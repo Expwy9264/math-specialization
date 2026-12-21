@@ -1,0 +1,6 @@
+degree(2,4) = 8
+deg K_C = 16 ; genus = 9 ; Harnack budget = 10
+plane quartic genus = 3 ; Harnack budget = 4
+quadric branch budgets = {'two_real_planes': 8, 'conjugate_planes_real_line': 2, 'quadric_cone': 10, 'nonsingular_quadric': 10}
+rank-one span-dimension budgets = {8: 8, 9: 10, 10: 10}
+All exact arithmetic checks passed; maximum budget is 10.
