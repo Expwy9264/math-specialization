@@ -1,0 +1,7 @@
+sharp subset-sum construction: PASS for all tested (g,r0), t=2^c
+all-m lower endpoint: PASS for K=1..5, m=1..60; K=5,m=10 gives c=2=ceil(10/9)
+disjoint 9-block family: PASS for k=1..30; c=k=n/9; matrix k=1 has t=2
+connected noncommuting chain: PASS for k=1..30; n=8k+1, c=k, n=9 check t<=2
+random locality inequality m <= (2K-1)c and c<=m: PASS
+random matrix spectral bound t(A) <= 2^c: PASS
+ALL CHECKS PASSED
