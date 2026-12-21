@@ -1,0 +1,4 @@
+Chern/closed N_q: exact for 3 <= q <= 60
+comparison (8): exact for 3 <= s <= 50 and all 1 <= r <= s-2
+order-5 r=2 bound: 2585; order-6 r=2 bound: 66677
+QR triangular-Gram identities: numerical sanity checks passed
