@@ -1,0 +1,13 @@
+t=4: value/moment/SOS errors=(2.3684757858670006e-16, 0.0, 0.0), Slater min eig=1.5
+t=5: value/moment/SOS errors=(2.9605947323337506e-16, 5.551115123125783e-17, 0.0), Slater min eig=2.4
+t=6: value/moment/SOS errors=(7.401486830834377e-16, 1.1102230246251565e-16, 0.0), Slater min eig=17.1177
+t=7: value/moment/SOS errors=(6.315935428978668e-15, 1.6653345369377348e-16, 0.0), Slater min eig=55.8132
+t=8: value/moment/SOS errors=(7.966691279734456e-15, 8.881784197001252e-16, 0.0), Slater min eig=278.183
+t=9: value/moment/SOS errors=(6.254929234494215e-14, 4.440892098500626e-16, 0.0), Slater min eig=1576.37
+t=4: even minimal-weight nullspace is exactly span(1,...,1)
+t=6: even minimal-weight nullspace is exactly span(1,...,1)
+t=8: even minimal-weight nullspace is exactly span(1,...,1)
+t=10: even minimal-weight nullspace is exactly span(1,...,1)
+t=12: even minimal-weight nullspace is exactly span(1,...,1)
+S4 example x**4 - x**3 - 53*x**2 + 54*x + 390 has four real roots and Galois group order 24
+PASS: all exact and numerical audits

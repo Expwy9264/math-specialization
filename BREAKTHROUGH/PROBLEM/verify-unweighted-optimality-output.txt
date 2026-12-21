@@ -1,0 +1,13 @@
+PASS exact alternating/moment audit: t=4, rank=3
+PASS exact alternating/moment audit: t=5, rank=5
+PASS exact alternating/moment audit: t=6, rank=5
+PASS exact alternating/moment audit: t=7, rank=7
+PASS exact alternating/moment audit: t=8, rank=7
+PASS exact alternating/moment audit: t=9, rank=9
+PASS explicit totally real S6 polynomial: T**6 - 28*T**5 + 293*T**4 - 1394*T**3 + 2856*T**2 - 1728*T - 30
+t,r,D,L,order,aux = (6, 4, 1, 1, 4, 3)
+exact baseline h(T) = 8*T**4 - 160*T**3 + 1108*T**2 - 3080*T + 3360
+max H/SOS/moment/basis/slack errors = (0.0, 3.410605131648481e-13, 2.220446049250313e-16, 3.2039865552335733e-12, 1.4901161193847656e-08)
+exact QQ convex fibres checked = 12
+exact Slater LDL diagonal = [1647280/9, 1278000, 12644352000/20591, 94832640000/25631]
+PASS full exact-QQ order-4 split-spectrum pencil
