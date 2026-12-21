@@ -1,0 +1,5 @@
+PASS: 427 exact algebraic checks
+(t, closed-polygon order, auxiliary dimension) = [(4, 3, 1), (5, 4, 2), (6, 4, 3)]
+PASS: all original slack traces, diagonal identities, closed planar vectors,
+      right-inverse/kernel fibers, and exact Slater LDL tests passed
+For t=6: order 4 < t-1=5; all coefficients remain exact real algebraic numbers.
