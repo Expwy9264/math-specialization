@@ -1,0 +1,4 @@
+PASS: 302 exact algebraic checks
+PASS: confluent identities, J-divisibility classification,
+      representative-dependence counterexample, both parity/dimension
+      formulas, and positive-base collision limits

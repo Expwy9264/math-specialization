@@ -1,0 +1,8 @@
+t=4: rank(alpha,N)=4, dim N=1, det G=12392
+t=5: rank(alpha,N)=5, dim N=2, det G=270124
+t=6: rank(alpha,N)=6, dim N=3, det G=8184120
+t=7: rank(alpha,N)=7, dim N=4, det G=201839364
+t=8: rank(alpha,N)=8, dim N=5, det G=4863254808
+t=9: rank(alpha,N)=9, dim N=6, det G=111215257440
+t=10: rank(alpha,N)=10, dim N=7, det G=2485850426192
+PASS: exact moment, Lagrange-vertex, full-rank, and nonnegative Dirac checks
