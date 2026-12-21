@@ -1,0 +1,10 @@
+exact Chebyshev identities: p=2,...,8 passed
+regular 12: N=12, order=7, aux=9, frequencies=[1, 2, 4]
+  all edges passed; slack err=1.33e-09, pencil err=1.03e-10, min Gram eig=-2.85e-10, Slater eig=1.000e+00
+regular 27: N=27, order=11, aux=24, frequencies=[1, 2, 3, 6, 9]
+  all edges passed; slack err=2.51e-08, pencil err=3.77e-09, min Gram eig=-2.88e-09, Slater eig=1.000e+00
+dihedral n=4, u=0.31: N=8, order=5, aux=5, frequencies=[1, 2]
+  all edges passed; slack err=1.71e-09, pencil err=5.50e-10, min Gram eig=-3.43e-10, Slater eig=6.752e-01
+dihedral n=9, u=0.1: N=18, order=9, aux=15, frequencies=[1, 2, 3, 6]
+  all edges passed; slack err=9.03e-08, pencil err=7.73e-09, min Gram eig=-1.11e-07, Slater eig=3.784e-01
+all checks passed
