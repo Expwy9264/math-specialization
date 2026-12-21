@@ -1,0 +1,5 @@
+spectrum [0, 1, 2, 3] : slack, rank-2 auxiliary, discriminant and resultant OK
+  Delta/(product of edges) = -48
+spectrum [0, 1, 2, 4] : slack, rank-2 auxiliary, discriminant and resultant OK
+  Delta/(product of edges) = -288
+M94 quartic: four real roots and Galois group S4 OK
