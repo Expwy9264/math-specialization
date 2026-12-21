@@ -1,0 +1,5 @@
+PASS: 427 exact algebraic/combinatorial checks
+Norm specialization: (x-6)^2-x=(x-4)(x-9); F(4,sqrt(4))=0
+Explicit environment: m=Y^2-x, d=1, ambient N=4, Delta=8
+Therefore no lower-edge SOS certificate on the 9 points 1,...,9
+from this ambient algebraic feature space.
